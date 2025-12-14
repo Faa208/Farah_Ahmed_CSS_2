@@ -1,0 +1,151 @@
+/* ===========================
+   Global text + typography
+   ========================== */
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif; /* font-family with fallback */
+  background: hsl(210, 50%, 95%);            /* HSL color */
+  line-height: 1.6;                          /* line-height */
+}
+
+h1 {
+  text-transform: uppercase;                 /* text-transform */
+  letter-spacing: 3px;                       /* letter-spacing */
+  text-align: center;                        /* text-align */
+  font-weight: 600;                          /* numeric font-weight */
+}
+
+/* ===========================
+   Header + navigation
+   =========================== */
+
+/* Fixed header (position: fixed, z-index, top/left/right) */
+.site-header {
+  position: fixed;                           /* fixed positioning */
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(255, 255, 255, 0.9);      /* rgba with opacity */
+  z-index: 100;                              /* z-index requirement */
+  padding: 10px;
+}
+
+/* Navigation: inline links */
+.navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar li {
+  display: inline;                           /* display: inline */
+  margin-right: 15px;
+}
+
+.navbar a {
+  color: rgb(255, 0, 0);                     /* RGB color */
+  text-decoration: none;
+}
+
+/* Space for fixed header */
+main {
+  margin-top: 80px;
+  padding: 20px;
+}
+
+/* Static positioning example */
+.static-example {
+  position: static;                          /* position: static */
+  color: blue;                               /* named color */
+}
+
+/* ===========================
+   Sticky bar
+   =========================== */
+
+/* Sticky bar (position: sticky, HSLA with opacity) */
+.sticky-bar {
+  position: sticky;                          /* sticky positioning */
+  top: 60px;
+  background: hsla(120, 60%, 70%, 0.8);      /* hsla color with opacity */
+  padding: 5px;
+}
+
+/* ===========================
+   Gallery cards
+   =========================== */
+
+.gallery-row {
+  text-align: center;
+}
+
+/* Relative card with inline-block (for layout) */
+.art card {
+  position: relative;                        /* relative positioning */
+  display: inline-block;                     /* inline-block */
+  width: 200px;
+  margin: 10px;
+  background: white;
+  border: 1px solid #ccc;
+}
+
+/* Image as block (display: block) */
+.art-card img {
+  width: 100%;
+  display: block;                            /* display: block */
+}
+
+/* Absolute badge using top/right + hex color */
+.badge {
+  position: absolute;                        /* absolute positioning */
+  top: 5px;
+  right: 5px;
+  background: #A52A2A;                       /* hex color */
+  color: white;
+  padding: 3px 6px;
+  font-size: 12px;
+}
+
+/* ===========================
+   Float and clear
+   =========================== */
+
+/* Float image left */
+.artist-box img {
+  float: left;                               /* float requirement */
+  width: 100px;
+  margin-right: 10px;
+}
+
+/* Clear floated image */
+.artist-box::after {
+  content: "";
+  display: block;
+  clear: both;                               /* clear requirement */
+}
+
+/* ===========================
+   Footer
+   =========================== */
+
+footer {
+  background: lightgray;                     /* named color */
+  text-align: center;
+  padding: 10px;
+}
+
+/* ===========================
+   Fixed contact buton
+   =========================== */
+
+/* Fixed button with bottom/left positioning */
+.contact-btn {
+  position: fixed;                           /* fixed */
+  bottom: 20px;                              /* bottom */
+  left: 20px;                                /* left */
+  background: red;                           /* named color */
+  color: white;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}

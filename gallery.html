@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gallery - My Art Gallery</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- Same fixed header -->
+  <header class="site-header">
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Gallery</h1>
+
+    <!-- Sticky bar (position: sticky requirement) -->
+    <div class="sticky-bar">
+      Filter: All · Abstract · Nature
+    </div>
+
+    <!-- Simple gallery layout -->
+    <div class="gallery-row">
+      <!-- Card 1: relative + absolute badge -->
+      <div class="art-card">
+        <span class="badge">New</span>
+        <img src="images/art1.jpg" alt="Artwork 1">
+      </div>
+
+      <!-- Card 2 -->
+      <div class="art-card">
+        <span class="badge">Featured</span>
+        <img src="images/art2.jpg" alt="Artwork 2">
+      </div>
+
+      <!-- Card 3 -->
+      <div class="art-card">
+        <span class="badge">Classic</span>
+        <img src="images/art3.jpg" alt="Artwork 3">
+      </div>
+    </div>
+
+    <!-- Float + clear example -->
+    <div class="artist-box">
+      <img src="images/artist.jpg" alt="Artist photo">
+      <p>
+        This text wraps around the floated image. It shows the use of
+        <strong>float</strong> and <strong>clear</strong> in CSS.
+      </p>
+    </div>
+
+  </main>
+
+  <footer>
+    <p>© 2025 My Art Gallery</p>
+  </footer>
+
+  <div class="contact-btn">Contact</div>
+
+</body>
+</html>
+ 

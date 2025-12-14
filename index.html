@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home - My Art Gallery</title>
+
+  <!-- Google Font (web font requirement) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal CSS (required) -->
+  <style>
+    /* Internal CSS example: text-align, font-style, word-spacing, font-weight */
+    .welcome-text {
+      text-align: center;
+      font-style: italic;
+      word-spacing: 4px;
+      font-weight: bold; /* keyword font-weight */
+      color: rgba(0, 0, 0, 0.7); /* rgba with opacity */
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Fixed header (position: fixed requirement) -->
+  <header class="site-header">
+    <nav class="navbar">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>My Art Gallery</h1>
+
+    <p class="welcome-text">
+      Welcome to my simple practice gallery website.
+    </p>
+
+    <!-- Inline CSS with comment (inline requirement) -->
+    <p>
+      <span style="color: green; font-weight: bold; /* inline style example */">
+        This text uses inline styling.
+      </span>
+    </p>
+
+    <p class="static-example">
+      This paragraph shows <strong>position: static</strong> (the default layout).
+    </p>
+  </main>
+
+  <footer>
+    <p>© 2025 My Art Gallery</p>
+  </footer>
+
+  <!-- Fixed contact button (position: fixed, bottom, left) -->
+  <div class="contact-btn">Contact</div>
+
+</body>
+</html>
+
